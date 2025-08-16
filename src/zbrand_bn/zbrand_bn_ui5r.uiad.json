@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "ZMM_BRAND",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZMM_BRAND"
+  },
+  "ui5AppDetails": {
+    "appId": "zbrandnew"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_BF62894C09211306DA379EF8BCEFD0BA3ED710EE_TM",
+    "semanticObject": "zbrands_so",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_BF62894C09211306DA379EF8BCEFD0BA3ED710EE_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZMM_BRAND",
+        "subtitle": "MM_BRANDS"
+      }
+    }
+  ]
+}

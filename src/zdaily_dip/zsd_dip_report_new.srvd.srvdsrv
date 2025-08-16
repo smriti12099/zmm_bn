@@ -1,0 +1,4 @@
+@EndUserText.label: 'New Daily Dip Report'
+define service ZSD_DIP_REPORT_NEW {
+  expose ZDIP_REPORT_NEW;
+}

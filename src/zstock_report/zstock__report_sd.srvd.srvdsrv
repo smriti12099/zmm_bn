@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definations for Stock Report'
+define service ZSTOCK__REPORT_SD {
+  expose ZSTOCK_REPORT_CDS;
+}

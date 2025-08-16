@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "BRAND_TAG",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "BRAND_TAG"
+  },
+  "ui5AppDetails": {
+    "appId": "zbrands"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_57A37C52CC0BB9685FC1756178534B87FBC73468_TM",
+    "semanticObject": "ZBRANDS_SO",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_57A37C52CC0BB9685FC1756178534B87FBC73468_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "BRAND_TAG",
+        "subtitle": "ZBT"
+      }
+    }
+  ]
+}

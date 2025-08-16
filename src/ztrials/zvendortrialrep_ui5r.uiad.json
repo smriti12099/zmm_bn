@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Vendor Trial Report",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Vendor Trial Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zvendortrialrep"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_6337FCB9AD44796551278EA211A01C8DDC14EA9E_TM",
+    "semanticObject": "zvendortrialrep_so",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_6337FCB9AD44796551278EA211A01C8DDC14EA9E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Vendor Trial Report",
+        "subtitle": "zvendor_trial_rep"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+projection implementation in class ZBP_C_DEALER_TABLE_BN unique;
+strict ( 2 );
+define behavior for ZC_DEALER_TABLE_BN alias ZcDealerTableBn
+use etag
+
+{
+  use create;
+  use update;
+  use delete;
+}

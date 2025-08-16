@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TABLE_BRAND_NEW'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TABLE_BRAND_NEW'
+  }
+}
+define service ZUI_TABLE_BRAND_NEW_O4 provider contracts odata_v4_ui {
+  expose ZC_TABLE_BRAND_NEW;
+}

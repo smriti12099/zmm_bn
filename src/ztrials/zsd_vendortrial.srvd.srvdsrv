@@ -1,0 +1,5 @@
+@EndUserText.label: 'Vendor Trial Balance'
+define service ZSD_VendorTrial {
+  expose ZSupplierTrial;
+  expose ZI_CompanyCodeVH;
+}

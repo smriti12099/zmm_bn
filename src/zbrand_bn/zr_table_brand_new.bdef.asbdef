@@ -1,0 +1,44 @@
+managed implementation in class ZBP_R_TABLE_BRAND_NEW unique;
+strict ( 2 );
+with draft;
+define behavior for ZR_TABLE_BRAND_NEW alias ZrTableBrandNew
+persistent table ZTABLE_BRAND_NEW
+draft table ZTBLE_BRND_NEW_D
+etag master LastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+
+{
+  field ( mandatory : create )
+   Brandcode;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt;
+
+  field ( readonly : update )
+   Brandcode;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZTABLE_BRAND_NEW
+  {
+    Brandcode = brandcode;
+    Brandtag = brandtag;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedBy = last_changed_by;
+    LastChangedAt = last_changed_at;
+  }
+}

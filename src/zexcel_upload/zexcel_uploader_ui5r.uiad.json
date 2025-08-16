@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Material Description Uploader",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Material Description Uploader"
+  },
+  "ui5AppDetails": {
+    "appId": "zexceluploader"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_4011A5DFB4EF2C9E2DFB0ABD17DB0A4CA60CC99F_TM",
+    "semanticObject": "zexcel_uploader_so",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_4011A5DFB4EF2C9E2DFB0ABD17DB0A4CA60CC99F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Material Description Uploader",
+        "subtitle": "ZMAT_UPLOADER"
+      }
+    }
+  ]
+}
